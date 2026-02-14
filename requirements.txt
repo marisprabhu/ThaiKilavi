@@ -1,0 +1,36 @@
+# Thaikilavi - Complete Life Companion Requirements
+
+# Core Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# Database
+sqlalchemy==2.0.23
+
+# AI
+anthropic==0.8.0
+openai==1.6.1
+openai-whisper==20231117
+
+# Audio
+soundfile==0.12.1
+pydub==0.25.1
+
+# Environment
+python-dotenv==1.0.0
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# Utilities
+python-dateutil==2.8.2
+requests==2.31.0
+
+# Frontend (Streamlit)
+streamlit==1.29.0
+plotly==5.18.0
+pandas==2.1.4
+pillow==10.1.0
+
+# Development
+pytest==7.4.3

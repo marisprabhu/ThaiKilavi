@@ -1,0 +1,143 @@
+<svg width="300" height="300" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Gradient Definitions -->
+  <defs>
+    <!-- Peacock body gradient -->
+    <linearGradient id="bodyGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e3a8a;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#3b82f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#60a5fa;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Feather gradients -->
+    <radialGradient id="featherGreen" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#10b981;stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#059669;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#047857;stop-opacity:1" />
+    </radialGradient>
+    
+    <radialGradient id="featherBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#06b6d4;stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#0891b2;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0e7490;stop-opacity:1" />
+    </radialGradient>
+    
+    <radialGradient id="featherPurple" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#a855f7;stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#9333ea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7e22ce;stop-opacity:1" />
+    </radialGradient>
+    
+    <!-- Eye gradient -->
+    <radialGradient id="eyeGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#fbbf24;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#f59e0b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d97706;stop-opacity:1" />
+    </radialGradient>
+    
+    <!-- Glow effect -->
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2.5" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background circle glow -->
+  <circle cx="150" cy="150" r="140" fill="url(#featherGreen)" opacity="0.1"/>
+  
+  <!-- Tail Feathers (Dancing pose - spread out) -->
+  <g id="tailFeathers" transform="translate(150, 200)">
+    <!-- Left feathers -->
+    <ellipse cx="-80" cy="-60" rx="25" ry="70" fill="url(#featherPurple)" opacity="0.8" transform="rotate(-40 -80 -60)"/>
+    <ellipse cx="-60" cy="-70" rx="22" ry="65" fill="url(#featherBlue)" opacity="0.8" transform="rotate(-30 -60 -70)"/>
+    <ellipse cx="-35" cy="-75" rx="20" ry="60" fill="url(#featherGreen)" opacity="0.8" transform="rotate(-15 -35 -75)"/>
+    
+    <!-- Center feathers -->
+    <ellipse cx="0" cy="-80" rx="18" ry="65" fill="url(#featherPurple)" opacity="0.9"/>
+    
+    <!-- Right feathers -->
+    <ellipse cx="35" cy="-75" rx="20" ry="60" fill="url(#featherGreen)" opacity="0.8" transform="rotate(15 35 -75)"/>
+    <ellipse cx="60" cy="-70" rx="22" ry="65" fill="url(#featherBlue)" opacity="0.8" transform="rotate(30 60 -70)"/>
+    <ellipse cx="80" cy="-60" rx="25" ry="70" fill="url(#featherPurple)" opacity="0.8" transform="rotate(40 80 -60)"/>
+    
+    <!-- Eye spots on feathers -->
+    <g id="eyeSpots">
+      <circle cx="-80" cy="-90" r="8" fill="url(#eyeGradient)" opacity="0.9"/>
+      <circle cx="-80" cy="-90" r="4" fill="#1e3a8a"/>
+      
+      <circle cx="-35" cy="-100" r="7" fill="url(#eyeGradient)" opacity="0.9"/>
+      <circle cx="-35" cy="-100" r="3" fill="#1e3a8a"/>
+      
+      <circle cx="0" cy="-110" r="8" fill="url(#eyeGradient)" opacity="0.9"/>
+      <circle cx="0" cy="-110" r="4" fill="#1e3a8a"/>
+      
+      <circle cx="35" cy="-100" r="7" fill="url(#eyeGradient)" opacity="0.9"/>
+      <circle cx="35" cy="-100" r="3" fill="#1e3a8a"/>
+      
+      <circle cx="80" cy="-90" r="8" fill="url(#eyeGradient)" opacity="0.9"/>
+      <circle cx="80" cy="-90" r="4" fill="#1e3a8a"/>
+    </g>
+  </g>
+  
+  <!-- Body (dancing pose - slightly tilted) -->
+  <g id="body" transform="translate(150, 180) rotate(5)">
+    <!-- Main body -->
+    <ellipse cx="0" cy="0" rx="20" ry="35" fill="url(#bodyGradient)" filter="url(#glow)"/>
+    
+    <!-- Neck -->
+    <ellipse cx="0" cy="-30" rx="8" ry="20" fill="url(#bodyGradient)"/>
+    
+    <!-- Head -->
+    <circle cx="0" cy="-45" r="12" fill="url(#bodyGradient)"/>
+    
+    <!-- Crown feathers -->
+    <g id="crown">
+      <ellipse cx="-6" cy="-52" rx="2" ry="8" fill="url(#featherGreen)" transform="rotate(-20 -6 -52)"/>
+      <ellipse cx="0" cy="-55" rx="2" ry="10" fill="url(#featherBlue)"/>
+      <ellipse cx="6" cy="-52" rx="2" ry="8" fill="url(#featherPurple)" transform="rotate(20 6 -52)"/>
+      
+      <!-- Crown tips (golden) -->
+      <circle cx="-6" cy="-58" r="2" fill="#fbbf24"/>
+      <circle cx="0" cy="-62" r="2.5" fill="#fbbf24"/>
+      <circle cx="6" cy="-58" r="2" fill="#fbbf24"/>
+    </g>
+    
+    <!-- Beak -->
+    <path d="M 0,-45 L 5,-42 L 0,-40 Z" fill="#f59e0b"/>
+    
+    <!-- Eye -->
+    <circle cx="-3" cy="-46" r="2" fill="white"/>
+    <circle cx="-2.5" cy="-46" r="1" fill="#1e3a8a"/>
+    <circle cx="-2" cy="-46.5" r="0.5" fill="white"/>
+    
+    <!-- Wing (dancing - spread) -->
+    <ellipse cx="-15" cy="5" rx="12" ry="25" fill="url(#featherBlue)" opacity="0.8" transform="rotate(-30 -15 5)"/>
+    <ellipse cx="15" cy="5" rx="12" ry="25" fill="url(#featherBlue)" opacity="0.8" transform="rotate(30 15 5)"/>
+    
+    <!-- Legs (dancing pose) -->
+    <line x1="-5" y1="30" x2="-8" y2="45" stroke="#d97706" stroke-width="2"/>
+    <line x1="5" y1="30" x2="10" y2="42" stroke="#d97706" stroke-width="2"/>
+    
+    <!-- Feet -->
+    <path d="M -8,45 L -10,47 M -8,45 L -6,47 M -8,45 L -8,47" stroke="#d97706" stroke-width="1.5"/>
+    <path d="M 10,42 L 8,44 M 10,42 L 12,44 M 10,42 L 10,44" stroke="#d97706" stroke-width="1.5"/>
+  </g>
+  
+  <!-- Decorative feather elements floating around (dancing motion) -->
+  <g opacity="0.4">
+    <ellipse cx="40" cy="100" rx="3" ry="8" fill="url(#featherGreen)" transform="rotate(45 40 100)"/>
+    <ellipse cx="260" cy="120" rx="3" ry="8" fill="url(#featherPurple)" transform="rotate(-45 260 120)"/>
+    <ellipse cx="230" cy="200" rx="3" ry="8" fill="url(#featherBlue)" transform="rotate(30 230 200)"/>
+    <ellipse cx="70" cy="220" rx="3" ry="8" fill="url(#featherGreen)" transform="rotate(-30 70 220)"/>
+  </g>
+  
+  <!-- Sparkle effects -->
+  <g opacity="0.6">
+    <circle cx="80" cy="80" r="2" fill="#fbbf24"/>
+    <circle cx="220" cy="90" r="2" fill="#06b6d4"/>
+    <circle cx="200" cy="180" r="1.5" fill="#10b981"/>
+    <circle cx="100" cy="200" r="2" fill="#a855f7"/>
+  </g>
+</svg>
